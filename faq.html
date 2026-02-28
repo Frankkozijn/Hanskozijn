@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veelgestelde Vragen — Hans Kozijn</title>
+  <meta name="description" content="Veelgestelde vragen over kunststof kozijnen, deuren en schuifpuien van Hans Kozijn. Vind antwoorden over producten, levering, montage en onderhoud.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand': '#2E5D8F',
+            'brand-dark': '#23486E',
+            'brand-light': '#3A6FA8',
+            'brand-lighter': '#7BA3C9',
+            'antraciet': '#3A4047',
+            'accent-green': '#5C8A5B',
+            'beige': '#E8DDD0',
+            'beige-light': '#F2EDE6',
+            'surface': '#F2EDE6',
+            'surface-dark': '#E8DDD0',
+            'dark': '#3A4047',
+            'gray-text': '#666666',
+          },
+          fontFamily: {
+            'heading': ['Poppins', 'sans-serif'],
+            'body': ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; letter-spacing: -0.02em; }
+    .btn-primary { transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease; }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(46, 93, 143, 0.35), 0 1px 3px rgba(0,0,0,0.15); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(46, 93, 143, 0.4); }
+    .footer-link { transition: color 0.2s ease, padding-left 0.2s ease; }
+    .footer-link:hover { color: #fff; padding-left: 4px; }
+    .star { color: #FFB800; }
+    [id] { scroll-margin-top: 100px; }
+    .nav-dropdown { opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease; }
+    .nav-item:hover .nav-dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+
+    /* FAQ accordion styles */
+    details summary { list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary .chevron-icon {
+      transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    details[open] summary .chevron-icon {
+      transform: rotate(180deg);
+    }
+    details[open] summary {
+      color: #2E5D8F;
+    }
+    .faq-card {
+      transition: box-shadow 0.3s ease;
+    }
+    .faq-card:hover {
+      box-shadow: 0 4px 16px rgba(46, 93, 143, 0.08), 0 1px 4px rgba(0,0,0,0.04);
+    }
+  </style>
+</head>
+<body class="bg-white text-dark font-body">
+
+  <!-- Top Bar -->
+  <div class="bg-antraciet text-white/70 text-xs py-2 hidden md:block">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+      <div class="flex items-center gap-5">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Ma-Vr 08:00 – 17:30
+        </span>
+        <a href="tel:0168323727" class="flex items-center gap-1.5 hover:text-white transition-colors duration-200">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          0168 32 37 27
+        </a>
+        <a href="mailto:info@hanskozijn.nl" class="flex items-center gap-1.5 hover:text-white transition-colors duration-200">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          info@hanskozijn.nl
+        </a>
+      </div>
+      <div class="flex items-center gap-1.5">
+        <span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span>
+        <span class="ml-1">Beoordeeld met een 8.8</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white sticky top-0 z-40 shadow-[0_2px_8px_rgba(0,0,0,0.06)]">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16 md:h-20">
+      <a href="/" class="flex items-center">
+        <span class="font-heading text-2xl md:text-3xl font-bold text-brand tracking-wide">HANS</span>
+        <span class="font-heading text-2xl md:text-3xl font-bold text-dark tracking-wide ml-1">KOZIJN</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7">
+        <div class="nav-item relative">
+          <button class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200 flex items-center gap-1 py-6">
+            Producten
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="nav-dropdown absolute top-full left-0 pt-1">
+            <div class="bg-white rounded-xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] border border-gray-100 p-2 min-w-[220px]">
+              <a href="kozijnen.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">
+                <svg class="w-5 h-5 text-brand-lighter" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4h16v16H4V4zm4 0v16m8-16v16M4 12h16"/></svg>
+                Kunststof kozijnen
+              </a>
+              <a href="deuren.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">
+                <svg class="w-5 h-5 text-brand-lighter" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 3h7v18H3V3zm7 9h4m-4-4h4m-4 8h4m4-13h4v18h-4V3z"/></svg>
+                Kunststof deuren
+              </a>
+              <a href="schuifpuien.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">
+                <svg class="w-5 h-5 text-brand-lighter" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4h16v16H4V4zm8 0v16M8 10h2m4 0h2"/></svg>
+                Schuifpuien
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="kleuren.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Kleuren</a>
+        <a href="werkwijze.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Werkwijze</a>
+        <a href="projecten.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Projecten</a>
+        <a href="over-ons.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Over ons</a>
+        <a href="contact.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact.html#offerte" class="btn-primary hidden sm:inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-5 py-2.5 rounded-full">
+          Gratis offerte
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <button onclick="document.getElementById('mob-nav').classList.toggle('hidden')" class="lg:hidden p-2 rounded-lg hover:bg-surface transition-colors duration-200" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mob-nav" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pb-4">
+      <p class="text-xs font-semibold text-gray-text uppercase tracking-wider pt-3 pb-2">Producten</p>
+      <a href="kozijnen.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Kunststof kozijnen</a>
+      <a href="deuren.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Kunststof deuren</a>
+      <a href="schuifpuien.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Schuifpuien</a>
+      <p class="text-xs font-semibold text-gray-text uppercase tracking-wider pt-4 pb-2">Menu</p>
+      <a href="kleuren.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Kleuren</a>
+      <a href="werkwijze.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Werkwijze</a>
+      <a href="projecten.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Projecten</a>
+      <a href="over-ons.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Over ons</a>
+      <a href="contact.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Contact</a>
+      <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-6 py-3 rounded-full mt-4">Gratis offerte</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Breadcrumb -->
+    <div class="bg-surface">
+      <div class="max-w-7xl mx-auto px-4 py-3">
+        <nav class="flex items-center gap-2 text-sm text-gray-text">
+          <a href="/" class="hover:text-brand transition-colors duration-200">Home</a>
+          <svg class="w-3.5 h-3.5 text-gray-text/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          <span class="text-dark font-medium">Veelgestelde vragen</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Hero / Title Section -->
+    <section class="bg-surface pb-12 pt-8 md:pt-12 md:pb-16">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <div class="inline-flex items-center gap-2 bg-brand/10 text-brand text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          FAQ
+        </div>
+        <h1 class="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-dark mb-4">Veelgestelde Vragen</h1>
+        <p class="text-gray-text text-base md:text-lg max-w-2xl mx-auto leading-relaxed">Hier vindt u antwoorden op de meest gestelde vragen over onze producten, levering, montage en onderhoud. Staat uw vraag er niet bij? Neem gerust <a href="contact.html" class="text-brand font-medium hover:text-brand-dark transition-colors duration-200">contact</a> met ons op.</p>
+      </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="py-12 md:py-20">
+      <div class="max-w-3xl mx-auto px-4">
+
+        <!-- Category 1: Over onze producten -->
+        <div class="mb-12">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-brand/10 rounded-xl flex items-center justify-center">
+              <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h16v16H4V4zm4 0v16m8-16v16M4 12h16"/></svg>
+            </div>
+            <h2 class="font-heading text-xl md:text-2xl font-bold text-dark">Over onze producten</h2>
+          </div>
+          <div class="space-y-3">
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Welke materialen gebruiken jullie?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Wij werken uitsluitend met hoogwaardige <strong class="text-dark">Duitse kunststof profielen</strong> van gerenommeerde merken als Sch&uuml;co en Gealan. Deze profielen staan bekend om hun duurzaamheid, isolerende werking en lange levensduur. Daarnaast bieden wij ook aluminium oplossingen aan voor specifieke toepassingen.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Wat voor glas zit er in de kozijnen?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Standaard leveren wij <strong class="text-dark">HR++ dubbel glas</strong> met uitstekende isolatiewaarden. Wilt u nog betere isolatie? Dan kunt u upgraden naar <strong class="text-dark">HR+++ triple glas</strong>. Al ons glas is voorzien van veiligheidsglas conform de geldende normen.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Zijn de kozijnen inbraakwerend?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Ja, al onze kozijnen worden standaard geleverd met <strong class="text-dark">meerpuntsvergrendeling</strong> en <strong class="text-dark">SKG** gecertificeerd veiligheidsglas</strong>. Dit biedt een hoog niveau van inbraakwerendheid en zorgt voor een veilig gevoel in uw woning.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoeveel kleuren zijn er beschikbaar?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Wij bieden meer dan <strong class="text-dark">125 kleuren en afwerkingen</strong> aan, van standaard wit tot realistische houtnerf-dessins. Zo vindt u altijd een kleur die perfect bij uw woning past. Bekijk ons volledige aanbod op onze <a href="kleuren.html" class="text-brand font-medium hover:text-brand-dark transition-colors duration-200">kleurenpagina</a>.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoe lang gaan kunststof kozijnen mee?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Bij normaal onderhoud gaan onze kunststof kozijnen <strong class="text-dark">meer dan 40 jaar</strong> mee. Ze zijn extreem weerbestendig en kleurvast. Wij geven standaard <strong class="text-dark">10 jaar garantie</strong> op al onze producten.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- Category 2: Bestellen & levering -->
+        <div class="mb-12">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-accent-green/10 rounded-xl flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+            </div>
+            <h2 class="font-heading text-xl md:text-2xl font-bold text-dark">Bestellen &amp; levering</h2>
+          </div>
+          <div class="space-y-3">
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoe vraag ik een offerte aan?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">U kunt eenvoudig een offerte aanvragen via ons <a href="contact.html#offerte" class="text-brand font-medium hover:text-brand-dark transition-colors duration-200">contactformulier</a>, telefonisch via <a href="tel:0168323727" class="text-brand font-medium hover:text-brand-dark transition-colors duration-200">0168 32 37 27</a> of per e-mail. Wij reageren altijd <strong class="text-dark">binnen 24 uur</strong> op uw aanvraag.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoe lang duurt de levertijd?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">De levertijd bedraagt gemiddeld <strong class="text-dark">5 tot 8 weken</strong>, afhankelijk van de gekozen kleur en specificaties. Standaard witte kozijnen hebben doorgaans een kortere levertijd. Wij houden u altijd op de hoogte van de voortgang.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Leveren jullie door heel Nederland?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Ja, wij leveren en plaatsen <strong class="text-dark">door heel Nederland</strong>. Onze montageteams zijn actief in alle provincies. Waar u ook woont, wij komen graag bij u langs voor een vrijblijvend adviesgesprek en inmeting.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Wat zijn de betalingsvoorwaarden?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">De betalingsvoorwaarden worden besproken tijdens het offertetraject. Wij vragen <strong class="text-dark">geen volledige vooruitbetaling</strong>. De exacte termijnen worden op maat afgestemd, zodat u geen onnodige financiele risico's loopt.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- Category 3: Montage & service -->
+        <div class="mb-12">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-brand/10 rounded-xl flex items-center justify-center">
+              <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h2 class="font-heading text-xl md:text-2xl font-bold text-dark">Montage &amp; service</h2>
+          </div>
+          <div class="space-y-3">
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Verzorgen jullie ook de montage?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Ja, wij verzorgen de <strong class="text-dark">complete montage</strong> met ons eigen team van ervaren vakmensen. Onze monteurs zijn gecertificeerd en werken door heel Nederland. Zo bent u verzekerd van een professioneel eindresultaat.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoe lang duurt de montage?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">De duur van de montage is afhankelijk van de omvang van het project. Voor een <strong class="text-dark">gemiddelde woning</strong> duurt de montage <strong class="text-dark">1 tot 3 werkdagen</strong>. Voor de start van het project ontvangt u van ons een duidelijke planning.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Moet ik thuis zijn tijdens de montage?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Ja, het is noodzakelijk dat er <strong class="text-dark">iemand aanwezig</strong> is tijdens de montage. Dit voor toegang tot de woning en eventuele afstemming over details. Uiteraard hoeft u niet de hele dag naast onze monteurs te staan.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Wat als er iets mis gaat na plaatsing?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Wij bieden <strong class="text-dark">10 jaar garantie</strong> op al onze producten en montage. Mocht er onverhoopt iets mis gaan, dan komen wij het probleem bij u oplossen. Neem contact met ons op en wij handelen uw melding snel en professioneel af.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+        <!-- Category 4: Onderhoud -->
+        <div class="mb-12">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 bg-accent-green/10 rounded-xl flex items-center justify-center">
+              <svg class="w-5 h-5 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            </div>
+            <h2 class="font-heading text-xl md:text-2xl font-bold text-dark">Onderhoud</h2>
+          </div>
+          <div class="space-y-3">
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Hoe onderhoud ik kunststof kozijnen?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Kunststof kozijnen vragen <strong class="text-dark">zeer weinig onderhoud</strong>. Reinig ze ongeveer 2 keer per jaar met lauw water en een mild schoonmaakmiddel. Gebruik geen schurende middelen. De beweegbare delen kunt u jaarlijks licht smeren met siliconenspray.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Moet ik de kozijnen schilderen?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Nee! Dat is juist een van de grote voordelen van kunststof kozijnen. Ze zijn <strong class="text-dark">volledig onderhoudsvrij</strong> en hoeven nooit geschilderd te worden. De kleur blijft jarenlang mooi en verkleurt niet door UV-straling.</p>
+              </div>
+            </details>
+
+            <details class="faq-card bg-white rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.04)] border border-gray-100 group">
+              <summary class="flex items-center justify-between px-6 py-4 cursor-pointer font-semibold text-dark hover:text-brand transition-colors duration-200 text-sm md:text-base">
+                Kan ik beschadigingen laten repareren?
+                <svg class="chevron-icon w-5 h-5 text-gray-text/50 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </summary>
+              <div class="px-6 pb-5">
+                <p class="text-gray-text text-sm leading-relaxed">Ja, kleine beschadigingen zoals krassen of deuken kunnen doorgaans <strong class="text-dark">professioneel gerepareerd</strong> worden. Neem <a href="contact.html" class="text-brand font-medium hover:text-brand-dark transition-colors duration-200">contact</a> met ons op voor een beoordeling. Wij adviseren u graag over de mogelijkheden.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="font-heading text-2xl md:text-3xl font-bold text-dark mb-4">Staat uw vraag er niet bij?</h2>
+        <p class="text-gray-text text-base md:text-lg max-w-xl mx-auto mb-8 leading-relaxed">Neem gerust contact met ons op. Wij helpen u graag verder en denken met u mee over de beste oplossing.</p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-7 py-3.5 rounded-full">
+            Vraag een offerte aan
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="contact.html" class="inline-flex items-center gap-2 bg-white text-dark text-sm font-semibold px-7 py-3.5 rounded-full border border-gray-200 hover:border-brand hover:text-brand transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40 active:scale-[0.98]" style="transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Neem contact op
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-antraciet text-white">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+        <!-- Brand -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center mb-5">
+            <span class="font-heading text-2xl font-bold text-white tracking-wide">HANS</span>
+            <span class="font-heading text-2xl font-bold text-brand-lighter tracking-wide ml-1">KOZIJN</span>
+          </div>
+          <p class="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">Hoogwaardige Duitse kunststof kozijnen, deuren en schuifpuien. Persoonlijk advies, vakkundige montage en 10 jaar garantie.</p>
+          <div class="space-y-2">
+            <a href="tel:0168323727" class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              0168 32 37 27
+            </a>
+            <a href="mailto:info@hanskozijn.nl" class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              info@hanskozijn.nl
+            </a>
+            <div class="flex items-center gap-2 text-sm text-white/60">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Campagneweg 28, Zevenbergen
+            </div>
+          </div>
+        </div>
+        <!-- Producten -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Producten</h4>
+          <ul class="space-y-2">
+            <li><a href="kozijnen.html" class="footer-link text-sm text-white/50">Kunststof kozijnen</a></li>
+            <li><a href="deuren.html" class="footer-link text-sm text-white/50">Kunststof deuren</a></li>
+            <li><a href="schuifpuien.html" class="footer-link text-sm text-white/50">Schuifpuien</a></li>
+            <li><a href="kleuren.html" class="footer-link text-sm text-white/50">Kleuren &amp; afwerkingen</a></li>
+            <li><a href="projecten.html" class="footer-link text-sm text-white/50">Projecten</a></li>
+          </ul>
+        </div>
+        <!-- Informatie -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Informatie</h4>
+          <ul class="space-y-2">
+            <li><a href="werkwijze.html" class="footer-link text-sm text-white/50">Werkwijze</a></li>
+            <li><a href="faq.html" class="footer-link text-sm text-white/50">Veelgestelde vragen</a></li>
+            <li><a href="over-ons.html" class="footer-link text-sm text-white/50">Over Hans Kozijn</a></li>
+            <li><a href="showrooms.html" class="footer-link text-sm text-white/50">Showroom</a></li>
+            <li><a href="contact.html" class="footer-link text-sm text-white/50">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Offerte -->
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Offerte aanvragen</h4>
+          <p class="text-sm text-white/50 leading-relaxed mb-4">Ontvang een vrijblijvende offerte op maat. Wij reageren binnen 24 uur.</p>
+          <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-5 py-2.5 rounded-full">
+            Vraag offerte aan
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <span class="text-xs text-white/40">&copy; 2025 Hans Kozijn. Alle rechten voorbehouden.</span>
+        <div class="flex items-center gap-4 text-xs text-white/40">
+          <span>Privacyverklaring</span>
+          <span>Algemene voorwaarden</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/31168323727" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_4px_14px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2" aria-label="Chat via WhatsApp" style="transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.216l-.257-.154-2.868.852.852-2.868-.154-.257A8 8 0 1112 20z"/></svg>
+  </a>
+
+</body>
+</html>

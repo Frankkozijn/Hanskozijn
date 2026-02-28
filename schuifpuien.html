@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schuifpuien — Hans Kozijn</title>
+  <meta name="description" content="Hoogwaardige schuifpuien uit Duitsland. Kunststof schuifpuien, hefschuifpuien, vouwwanden en aluminium schuifpuien. Vakkundige montage door Hans Kozijn.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand': '#2E5D8F',
+            'brand-dark': '#23486E',
+            'brand-light': '#3A6FA8',
+            'brand-lighter': '#7BA3C9',
+            'antraciet': '#3A4047',
+            'accent-green': '#5C8A5B',
+            'beige': '#E8DDD0',
+            'beige-light': '#F2EDE6',
+            'surface': '#F2EDE6',
+            'surface-dark': '#E8DDD0',
+            'dark': '#3A4047',
+            'gray-text': '#666666',
+          },
+          fontFamily: {
+            'heading': ['Poppins', 'sans-serif'],
+            'body': ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; letter-spacing: -0.02em; }
+    .btn-primary { transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease; }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(46, 93, 143, 0.35), 0 1px 3px rgba(0,0,0,0.15); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(46, 93, 143, 0.4); }
+    .product-card { transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease; }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1), 0 4px 8px rgba(0,0,0,0.06); }
+    .footer-link { transition: color 0.2s ease, padding-left 0.2s ease; }
+    .footer-link:hover { color: #fff; padding-left: 4px; }
+    .star { color: #FFB800; }
+    [id] { scroll-margin-top: 100px; }
+    .nav-dropdown { opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease; }
+    .nav-item:hover .nav-dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-white text-dark font-body">
+  <!-- Top Bar -->
+  <div class="bg-antraciet text-white/70 text-xs py-2 hidden md:block">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+      <div class="flex items-center gap-5">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Ma-Vr 08:00 – 17:30
+        </span>
+        <a href="tel:0168323727" class="flex items-center gap-1.5 hover:text-white transition-colors duration-200">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          0168 32 37 27
+        </a>
+        <a href="mailto:info@hanskozijn.nl" class="flex items-center gap-1.5 hover:text-white transition-colors duration-200">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          info@hanskozijn.nl
+        </a>
+      </div>
+      <div class="flex items-center gap-1.5">
+        <span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span><span class="star text-xs">&#9733;</span>
+        <span class="ml-1">Beoordeeld met een 8.8</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="bg-white sticky top-0 z-40 shadow-[0_2px_8px_rgba(0,0,0,0.06)]">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16 md:h-20">
+      <a href="/" class="flex items-center">
+        <span class="font-heading text-2xl md:text-3xl font-bold text-brand tracking-wide">HANS</span>
+        <span class="font-heading text-2xl md:text-3xl font-bold text-dark tracking-wide ml-1">KOZIJN</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7">
+        <div class="nav-item relative">
+          <button class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200 flex items-center gap-1 py-6">
+            Producten
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="nav-dropdown absolute top-full left-0 pt-1">
+            <div class="bg-white rounded-xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] border border-gray-100 p-2 min-w-[220px]">
+              <a href="kozijnen.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">Kunststof kozijnen</a>
+              <a href="deuren.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">Kunststof deuren</a>
+              <a href="schuifpuien.html" class="flex items-center gap-3 px-3 py-2.5 text-sm text-dark hover:text-brand hover:bg-surface rounded-lg transition-colors duration-200">Schuifpuien</a>
+            </div>
+          </div>
+        </div>
+        <a href="kleuren.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Kleuren</a>
+        <a href="werkwijze.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Werkwijze</a>
+        <a href="projecten.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Projecten</a>
+        <a href="over-ons.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Over ons</a>
+        <a href="contact.html" class="text-sm font-semibold text-dark hover:text-brand transition-colors duration-200">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact.html#offerte" class="btn-primary hidden sm:inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-5 py-2.5 rounded-full">
+          Gratis offerte
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <button onclick="document.getElementById('mob-nav').classList.toggle('hidden')" class="lg:hidden p-2 rounded-lg hover:bg-surface transition-colors duration-200" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mob-nav" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 pb-4">
+      <p class="text-xs font-semibold text-gray-text uppercase tracking-wider pt-3 pb-2">Producten</p>
+      <a href="kozijnen.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Kunststof kozijnen</a>
+      <a href="deuren.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Kunststof deuren</a>
+      <a href="schuifpuien.html" class="block text-sm font-semibold text-dark py-2.5 pl-3 border-b border-gray-50">Schuifpuien</a>
+      <p class="text-xs font-semibold text-gray-text uppercase tracking-wider pt-4 pb-2">Menu</p>
+      <a href="kleuren.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Kleuren</a>
+      <a href="werkwijze.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Werkwijze</a>
+      <a href="projecten.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Projecten</a>
+      <a href="over-ons.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Over ons</a>
+      <a href="contact.html" class="block text-sm font-semibold text-dark py-2.5 border-b border-gray-50">Contact</a>
+      <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-6 py-3 rounded-full mt-4">Gratis offerte</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumb -->
+    <div class="bg-surface">
+      <div class="max-w-7xl mx-auto px-4 py-3">
+        <nav class="flex items-center gap-2 text-sm text-gray-text">
+          <a href="/" class="hover:text-brand transition-colors duration-200">Home</a>
+          <svg class="w-3.5 h-3.5 text-gray-text/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          <span class="text-dark font-medium">Schuifpuien</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://wndw.nl/wp-content/uploads/2024/09/modern-sliding-glass-doors-2021-12-09-02-37-42-utc-1170x658-1-e1707440595928.jpg" alt="Schuifpuien" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark/80 via-dark/60 to-dark/30"></div>
+      </div>
+      <div class="relative max-w-7xl mx-auto px-4 py-20 md:py-32">
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">Schuifpuien</h1>
+          <p class="text-lg md:text-xl text-white/80 leading-relaxed mb-8">Breng buiten naar binnen met een hoogwaardige schuifpui. Maximaal lichtinval, naadloze overgangen en uitstekende isolatie.</p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="contact.html#offerte" class="btn-primary inline-flex items-center justify-center gap-2 bg-brand text-white text-sm font-semibold px-7 py-3.5 rounded-full">
+              Vraag een offerte aan
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="tel:0168323727" class="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-sm text-white text-sm font-semibold px-7 py-3.5 rounded-full border border-white/20 hover:bg-white/20 transition-colors duration-200">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Bel ons direct
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <span class="inline-block text-brand font-semibold text-sm uppercase tracking-wider mb-4">Breng buiten naar binnen</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">De ultieme verbinding met uw tuin</h2>
+          <p class="text-gray-text leading-relaxed text-lg" style="line-height: 1.7;">
+            Een schuifpui transformeert uw woonkamer. Het grote glasoppervlak zorgt voor een overvloed aan daglicht en een naadloze overgang naar uw tuin of terras. Bij Hans Kozijn leveren wij schuifpuien van Duitse topkwaliteit die soepel lopen, uitstekend isoleren en jarenlang probleemloos functioneren. Of het nu gaat om een standaard schuifpui, een hefschuifpui of een complete vouwwand: wij maken het op maat.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Typen Schuifpuien Section -->
+    <section class="py-20 md:py-28 bg-surface">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-14">
+          <span class="inline-block text-brand font-semibold text-sm uppercase tracking-wider mb-4">Ons assortiment</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-dark">Typen schuifpuien</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Card 1: Schuifpui kunststof -->
+          <div class="product-card bg-white rounded-2xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/modern-sliding-glass-doors-2021-12-09-02-37-42-utc-1170x658-1-e1707440595928.jpg" alt="Kunststof schuifpui" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <h3 class="absolute bottom-4 left-5 text-xl font-bold text-white">Schuifpui kunststof</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-gray-text text-sm leading-relaxed mb-4" style="line-height: 1.7;">De klassieke schuifpui in hoogwaardig kunststof. Twee of drie panelen die soepel langs elkaar schuiven op een roestvrijstalen rail. Standaard voorzien van HR++ isolatieglas en meerpuntssluiting. De meest gekozen oplossing voor een betaalbare, energiezuinige verbinding met uw tuin.</p>
+              <a href="contact.html#offerte" class="inline-flex items-center gap-1.5 text-brand text-sm font-semibold hover:gap-2.5 transition-all duration-200">
+                Offerte aanvragen
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: Hefschuifpui -->
+          <div class="product-card bg-white rounded-2xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/Ternaard10-1024x683.jpg" alt="Hefschuifpui" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <h3 class="absolute bottom-4 left-5 text-xl font-bold text-white">Hefschuifpui</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-gray-text text-sm leading-relaxed mb-4" style="line-height: 1.7;">Het topmodel onder de schuifpuien. Door het hef-mechanisme wordt het paneel eerst iets opgetild en schuift het vervolgens moeiteloos open. Dit maakt grotere en zwaardere panelen mogelijk, met een optimale afdichting wanneer gesloten. Geschikt voor openingen tot 6 meter breed en met drempelloze uitvoering.</p>
+              <a href="contact.html#offerte" class="inline-flex items-center gap-1.5 text-brand text-sm font-semibold hover:gap-2.5 transition-all duration-200">
+                Offerte aanvragen
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3: Vouwwand -->
+          <div class="product-card bg-white rounded-2xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/TR051-Bartok-scaled-1.jpg" alt="Vouwwand" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <h3 class="absolute bottom-4 left-5 text-xl font-bold text-white">Vouwwand</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-gray-text text-sm leading-relaxed mb-4" style="line-height: 1.7;">Voor wie de gehele wand wil kunnen openen. Een vouwwand bestaat uit meerdere panelen die als een harmonica opvouwen, waardoor de volledige opening vrij komt. Ideaal voor een naadloze overgang tussen woonkamer en terras. De panelen vouwen compact op aan &eacute;&eacute;n zijde.</p>
+              <a href="contact.html#offerte" class="inline-flex items-center gap-1.5 text-brand text-sm font-semibold hover:gap-2.5 transition-all duration-200">
+                Offerte aanvragen
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 4: Schuifpui aluminium -->
+          <div class="product-card bg-white rounded-2xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/modern-sliding-glass-doors-2021-12-09-02-37-42-utc-1170x658-1-e1707440595928.jpg" alt="Aluminium schuifpui" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <h3 class="absolute bottom-4 left-5 text-xl font-bold text-white">Schuifpui aluminium</h3>
+            </div>
+            <div class="p-6">
+              <p class="text-gray-text text-sm leading-relaxed mb-4" style="line-height: 1.7;">Voor een ultraslanke uitstraling. Aluminium profielen zijn smaller dan kunststof, wat resulteert in meer glas en minder kozijn. Met thermisch onderbroken profielen bieden ook aluminium schuifpuien uitstekende isolatiewaarden. De perfecte keuze voor moderne architectuur.</p>
+              <a href="contact.html#offerte" class="inline-flex items-center gap-1.5 text-brand text-sm font-semibold hover:gap-2.5 transition-all duration-200">
+                Offerte aanvragen
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technische Specificaties Section -->
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <span class="inline-block text-brand font-semibold text-sm uppercase tracking-wider mb-4">Kwaliteit in detail</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">Technische specificaties</h2>
+            <p class="text-gray-text leading-relaxed mb-8" style="line-height: 1.7;">
+              Onze schuifpuien worden vervaardigd met de nieuwste technologie&euml;n en materialen. Elke schuifpui wordt op maat gemaakt in Duitsland en voldoet aan de strengste kwaliteitsnormen.
+            </p>
+            <div class="space-y-5">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-dark mb-1">HR++ en HR+++ isolatieglas</h3>
+                  <p class="text-gray-text text-sm leading-relaxed" style="line-height: 1.7;">Standaard HR++ glas met U-waarde van 1.1 W/m2K. Optioneel HR+++ drievoudig glas met U-waarde 0.7 W/m2K voor maximale energiebesparing.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-dark mb-1">Thermische isolatie</h3>
+                  <p class="text-gray-text text-sm leading-relaxed" style="line-height: 1.7;">Meerkaners profielen met thermische onderbreking. Uw schuifpui isoleert net zo goed als de omliggende gevel, zonder koudeval of condensvorming.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-dark mb-1">Afmetingen tot 6 meter breed</h3>
+                  <p class="text-gray-text text-sm leading-relaxed" style="line-height: 1.7;">Onze hefschuifpuien zijn leverbaar in breedtes tot 6 meter. Met panelen van maximaal 3 meter breed en 2,8 meter hoog voor een indrukwekkend glasoppervlak.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-dark mb-1">Inbraakwerend</h3>
+                  <p class="text-gray-text text-sm leading-relaxed" style="line-height: 1.7;">Meerpuntssluiting en optioneel RC2-classificering. Veiligheidsbeslag en anti-oplichthaken zorgen voor maximale beveiliging van uw woning.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="rounded-2xl overflow-hidden shadow-[0_8px_32px_rgba(0,0,0,0.1)]">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/modern-sliding-glass-doors-2021-12-09-02-37-42-utc-1170x658-1-e1707440595928.jpg" alt="Technische specificaties schuifpuien" class="w-full h-auto">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voordelen Section -->
+    <section class="py-20 md:py-28 bg-surface">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-14">
+          <span class="inline-block text-brand font-semibold text-sm uppercase tracking-wider mb-4">De voordelen</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-dark">Waarom een schuifpui?</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Voordeel 1: Natural light -->
+          <div class="bg-white rounded-2xl p-8 shadow-[0_2px_12px_rgba(0,0,0,0.04)] text-center">
+            <div class="w-16 h-16 rounded-2xl bg-brand/10 flex items-center justify-center mx-auto mb-5">
+              <svg class="w-8 h-8 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-dark mb-3">Natuurlijk licht</h3>
+            <p class="text-gray-text text-sm" style="line-height: 1.7;">Het grote glasoppervlak laat een overvloed aan daglicht binnen. Uw woonkamer voelt groter, lichter en ruimer aan. Minder kunstlicht nodig overdag.</p>
+          </div>
+
+          <!-- Voordeel 2: Space creation -->
+          <div class="bg-white rounded-2xl p-8 shadow-[0_2px_12px_rgba(0,0,0,0.04)] text-center">
+            <div class="w-16 h-16 rounded-2xl bg-brand/10 flex items-center justify-center mx-auto mb-5">
+              <svg class="w-8 h-8 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-dark mb-3">Ruimtecre&euml;rend</h3>
+            <p class="text-gray-text text-sm" style="line-height: 1.7;">Open de schuifpui en uw woonkamer loopt door in uw tuin. Een vloeiende overgang die uw leefruimte in de zomer effectief verdubbelt.</p>
+          </div>
+
+          <!-- Voordeel 3: Energy efficient -->
+          <div class="bg-white rounded-2xl p-8 shadow-[0_2px_12px_rgba(0,0,0,0.04)] text-center">
+            <div class="w-16 h-16 rounded-2xl bg-brand/10 flex items-center justify-center mx-auto mb-5">
+              <svg class="w-8 h-8 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-dark mb-3">Energiezuinig</h3>
+            <p class="text-gray-text text-sm" style="line-height: 1.7;">Dankzij HR++ of HR+++ isolatieglas en thermisch onderbroken profielen bespaart u op stookkosten. Geen tocht, geen condens, lage energierekening.</p>
+          </div>
+
+          <!-- Voordeel 4: Aesthetic enrichment -->
+          <div class="bg-white rounded-2xl p-8 shadow-[0_2px_12px_rgba(0,0,0,0.04)] text-center">
+            <div class="w-16 h-16 rounded-2xl bg-brand/10 flex items-center justify-center mx-auto mb-5">
+              <svg class="w-8 h-8 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-dark mb-3">Esthetische verrijking</h3>
+            <p class="text-gray-text text-sm" style="line-height: 1.7;">Een schuifpui voegt direct waarde toe aan uw woning. Het strakke design past bij zowel moderne als klassieke architectuur en verhoogt de uitstraling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra Info Section -->
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div class="relative order-2 lg:order-1">
+            <div class="rounded-2xl overflow-hidden shadow-[0_8px_32px_rgba(0,0,0,0.1)]">
+              <img src="https://wndw.nl/wp-content/uploads/2024/09/Ternaard10-1024x683.jpg" alt="Schuifpui montage" class="w-full h-auto">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2">
+            <span class="inline-block text-brand font-semibold text-sm uppercase tracking-wider mb-4">Complete service</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">Van advies tot montage</h2>
+            <p class="text-gray-text leading-relaxed mb-6" style="line-height: 1.7;">
+              Een schuifpui plaatsen is een ingrijpende verbouwing. Daarom begeleiden wij u door het hele proces: van het eerste adviesgesprek en de inmeting tot de daadwerkelijke montage en oplevering. Onze ervaren monteurs zorgen voor een perfecte installatie.
+            </p>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-center gap-3">
+                <div class="w-5 h-5 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-3 h-3 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-sm text-dark">Gratis adviesgesprek en inmeting bij u thuis</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div class="w-5 h-5 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-3 h-3 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-sm text-dark">Constructieve beoordeling indien nodig</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div class="w-5 h-5 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-3 h-3 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-sm text-dark">Professionele demontage en afvoer oud materiaal</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div class="w-5 h-5 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-3 h-3 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-sm text-dark">Montage inclusief afwerking en stucwerk</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <div class="w-5 h-5 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-3 h-3 text-accent-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-sm text-dark">10 jaar garantie op materiaal en montage</span>
+              </li>
+            </ul>
+            <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-7 py-3.5 rounded-full">
+              Vraag een offerte aan
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-20 md:py-28 bg-brand relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-80 h-80 bg-white rounded-full translate-x-1/3 translate-y-1/3"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Droomt u van een schuifpui?</h2>
+        <p class="text-white/80 text-lg mb-8 max-w-2xl mx-auto" style="line-height: 1.7;">Ontvang binnen 24 uur een vrijblijvende offerte op maat. Wij adviseren u graag over de mogelijkheden voor uw woning.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html#offerte" class="btn-primary inline-flex items-center justify-center gap-2 bg-white text-brand text-sm font-semibold px-8 py-4 rounded-full hover:bg-white/90">
+            Vraag offerte aan
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="tel:0168323727" class="inline-flex items-center justify-center gap-2 bg-white/10 text-white text-sm font-semibold px-8 py-4 rounded-full border border-white/20 hover:bg-white/20 transition-colors duration-200">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            0168 32 37 27
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-antraciet text-white">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-2">
+          <div class="flex items-center mb-5">
+            <span class="font-heading text-2xl font-bold text-white tracking-wide">HANS</span>
+            <span class="font-heading text-2xl font-bold text-brand-lighter tracking-wide ml-1">KOZIJN</span>
+          </div>
+          <p class="text-white/50 text-sm leading-relaxed mb-6 max-w-sm">Hoogwaardige Duitse kunststof kozijnen, deuren en schuifpuien. Persoonlijk advies, vakkundige montage en 10 jaar garantie.</p>
+          <div class="space-y-2">
+            <a href="tel:0168323727" class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              0168 32 37 27
+            </a>
+            <a href="mailto:info@hanskozijn.nl" class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              info@hanskozijn.nl
+            </a>
+            <div class="flex items-center gap-2 text-sm text-white/60">
+              <svg class="w-4 h-4 text-brand-lighter flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Campagneweg 28, Zevenbergen
+            </div>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Producten</h4>
+          <ul class="space-y-2">
+            <li><a href="kozijnen.html" class="footer-link text-sm text-white/50">Kunststof kozijnen</a></li>
+            <li><a href="deuren.html" class="footer-link text-sm text-white/50">Kunststof deuren</a></li>
+            <li><a href="schuifpuien.html" class="footer-link text-sm text-white/50">Schuifpuien</a></li>
+            <li><a href="kleuren.html" class="footer-link text-sm text-white/50">Kleuren &amp; afwerkingen</a></li>
+            <li><a href="projecten.html" class="footer-link text-sm text-white/50">Projecten</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Informatie</h4>
+          <ul class="space-y-2">
+            <li><a href="werkwijze.html" class="footer-link text-sm text-white/50">Werkwijze</a></li>
+            <li><a href="faq.html" class="footer-link text-sm text-white/50">Veelgestelde vragen</a></li>
+            <li><a href="over-ons.html" class="footer-link text-sm text-white/50">Over Hans Kozijn</a></li>
+            <li><a href="showrooms.html" class="footer-link text-sm text-white/50">Showroom</a></li>
+            <li><a href="contact.html" class="footer-link text-sm text-white/50">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4">Offerte aanvragen</h4>
+          <p class="text-sm text-white/50 leading-relaxed mb-4">Ontvang een vrijblijvende offerte op maat. Wij reageren binnen 24 uur.</p>
+          <a href="contact.html#offerte" class="btn-primary inline-flex items-center gap-2 bg-brand text-white text-sm font-semibold px-5 py-2.5 rounded-full">
+            Vraag offerte aan
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <span class="text-xs text-white/40">&copy; 2025 Hans Kozijn. Alle rechten voorbehouden.</span>
+        <div class="flex items-center gap-4 text-xs text-white/40">
+          <span>Privacyverklaring</span>
+          <span>Algemene voorwaarden</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/31168323727" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_4px_14px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2" aria-label="Chat via WhatsApp" style="transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.216l-.257-.154-2.868.852.852-2.868-.154-.257A8 8 0 1112 20z"/></svg>
+  </a>
+</body>
+</html>
